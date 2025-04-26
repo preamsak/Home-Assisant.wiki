@@ -1,9 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>🌟 Securely Exposing Home Assistant VM to Internet with Tailscale</h1>
-<p><a href="https://github.com/"><img src="https://img.shields.io/badge/Made%20with-Love-red.svg" alt="Made-With-Love"></a><br>
-<a href="https://www.vmware.com/products/workstation-pro.html"><img src="https://img.shields.io/badge/Platform-VMware%20Workstation-blue.svg" alt="VMware-Workstation"></a><br>
-<a href="https://tailscale.com/"><img src="https://img.shields.io/badge/Network-Tailscale-green.svg" alt="Tailscale-VPN"></a></p>
+<p><br>
+\</p>
 <hr>
 <h2>🚀 Project Overview</h2>
 <p>This project documents how I set up <strong>Home Assistant</strong> inside a <strong>VMware Workstation</strong> virtual machine,<br>
